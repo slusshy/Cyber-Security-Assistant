@@ -1,0 +1,38 @@
+﻿# Built artifacts
+build/
+*.apk
+*.aar
+*.ap_
+*.dex
+out/
+
+# IDE settings
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/navEditor.xml
+.idea/deploymentTargetSelector.xml
+
+# Gradle
+.gradle/
+local.properties
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Android Studio / Local config
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
